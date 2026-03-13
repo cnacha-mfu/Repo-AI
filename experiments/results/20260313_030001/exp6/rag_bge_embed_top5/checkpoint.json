@@ -1,0 +1,22 @@
+{
+  "rb_ansible_refactor_add-log-parameter-get-group-vars": "done",
+  "rb_ansible_refactor_add-log-parameter-is-systemd-managed": "done",
+  "rb_ansible_refactor_combine-namespace-compat": "done",
+  "rb_ansible_refactor_data-to-inventory-data": "done",
+  "rb_ansible_refactor_move-quoting-splitter": "done",
+  "rb_ansible_refactor_new-inventory-patterns": "done",
+  "rb_ansible_refactor_new-utils-class-connection": "done",
+  "rb_ansible_refactor_new-utils-from-basic": "done",
+  "rb_ansible_refactor_parse_key_value": "done",
+  "rb_ansible_refactor_rename-lenient-lowercase": "done",
+  "rb_ansible_refactor_sort-groups-to-group-sort": "done",
+  "rb_celery_refactor_add-log-parameter-get-digest-algorithm": "done",
+  "rb_celery_refactor_add-log-parameter-node-format": "done",
+  "rb_celery_refactor_annotation-utils": "done",
+  "rb_celery_refactor_autoretry-to-retry": "done",
+  "rb_celery_refactor_combine-unpickle": "done",
+  "rb_celery_refactor_dump-message-to-serialization": "done",
+  "rb_celery_refactor_ensure_serialize": "done",
+  "rb_celery_refactor_evaluate-promises-to-serialization": "done",
+  "rb_celery_refactor_expand-router-string-to-utils": "done"
+}
